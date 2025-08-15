@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Testimonial Card</title>
+    <style>
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #f0f0f0;
+        font-family: Arial, sans-serif;
+        }
+    .testimonial {
+        width: 350px;
+        background: black;
+        color: white;
+        padding: 30px;
+        height: 300px;
+        border-radius: 10px;
+        position: relative;
+        text-align: center;
+    }
+    .testimonial::before {
+        content: "“";
+        font-size: 50px;
+        position: absolute;
+        top: 10px;
+        left: 15px;
+        color: white;
+    }
+    .testimonial::after {
+        content: "”";
+        font-size: 50px;
+        position: absolute;
+        bottom: 5px;
+        right: 15px;
+        color: white;
+    }
+    .name {
+        font-weight: bold;
+        font-size: 18px;
+        margin-bottom: 5px;
+        padding-top: 60px;
+    }
+    .role {
+        font-size: 14px;
+        color: #ccc;
+        margin-bottom: 15px;
+    }
+    .text {
+        font-size: 14px;
+        color: #aaa;
+        line-height: 1.5;
+    }
+    </style>
+</head>
+<body>
+    <div class="testimonial">
+        <div class="name">Talha iftikhar</div>
+            <div class="role">Manufacturing Associate @ Northvolt</div>
+            <div class="text">
+                I am delighted to recommend Nameer for his outstanding work in developing and managing the website for my business, Encirkel. His expertise in web development is truly impressive, and his attention to detail ensures that our site not only looks great but also functions seamlessly.
+        </div>
+    </div>
+</body>
+</html>
